@@ -1,5 +1,7 @@
 # Loan Approval Prediction — Educational ML Demo
 
+**Live demo:** [Open the Streamlit application](https://loan-approval-app-fws646gfm834mwopk4uzxe.streamlit.app/)
+
 A Streamlit interface that demonstrates how a pre-trained classification model can turn applicant inputs into a binary loan-approval prediction.
 
 ## What the application demonstrates
